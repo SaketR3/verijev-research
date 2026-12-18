@@ -1,0 +1,68 @@
+role,field,review_id,title,n_decisions
+calibration,Clinical psychology,Boersma-van_Dam_2024,The prevalence of posttraumatic stress disorder symptomatology and diagnosis in burn survivors: a systematic review and meta-analysis,53
+calibration,Educational psychology,Noetel_2021,Multimedia Design for Learning: An Overview of Reviews With Meta-Meta-Analysis,38
+calibration,Medicine (Cochrane),CD000155,CD000155 Ovulation suppression for endometriosis for women with subfertility,42
+calibration,Medicine (Cochrane),CD000160,CD000160 Patch angioplasty versus primary closure for carotid endarterectomy,7
+calibration,Medicine (Cochrane),CD000523,CD000523 Interventions for treating isolated diaphyseal fractures of the ulna in adults,6
+calibration,Medicine (Cochrane),CD001298,CD001298 Fluid and pharmacological agents for adhesion prevention after gynaecological surgery,20
+calibration,Medicine (Cochrane),CD001552,CD001552 Surgical versus non-surgical treatment for carpal tunnel syndrome,1
+calibration,Medicine (Cochrane),CD002064,CD002064 Recombinant human insulin-like growth factor I (rhIGF-I) for the treatment of amyotrophic lateral sc,2
+calibration,Medicine (Cochrane),CD002733,CD002733 Influenza vaccine for patients with chronic obstructive pulmonary disease,27
+calibration,Medicine (Cochrane),CD004069,CD004069 Vitamin E supplementation in pregnancy,5
+calibration,Medicine (Cochrane),CD004214,CD004214 Transfer of preterm infants from incubator to open cot at lower versus higher body weight,5
+calibration,Medicine (Cochrane),CD004241,CD004241 Medical interventions for fungal keratitis,18
+calibration,Medicine (Cochrane),CD004479,CD004479 Simple aspiration versus intercostal tube drainage for primary spontaneous pneumothorax in adults,5
+calibration,Medicine (Cochrane),CD005025,CD005025 Reminder packaging for improving adherence to self-administered long-term medications,38
+calibration,Medicine (Cochrane),CD005055,CD005055 Inhaled nitric oxide for the postoperative management of pulmonary hypertension in infants and child,8
+calibration,Medicine (Cochrane),CD005083,CD005083 Honey as a topical treatment for wounds,44
+calibration,Medicine (Cochrane),CD005128,CD005128 Interventions for preventing and treating kidney disease in Henoch-Schnlein Purpura (HSP),4
+calibration,Medicine (Cochrane),CD005426,CD005426 Nutritional support for acute kidney injury,9
+calibration,Medicine (Cochrane),CD005607,CD005607 Antibiotics to reduce post-tonsillectomy morbidity,11
+calibration,Medicine (Cochrane),CD006839,CD006839 Treatment for ulnar neuropathy at the elbow,8
+calibration,Medicine (Cochrane),CD006902,CD006902 Music interventions for mechanically ventilated patients,18
+calibration,Medicine (Cochrane),CD007020,CD007020 Antioxidant supplementation for lung disease in cystic fibrosis,29
+calibration,Medicine (Cochrane),CD007428,CD007428 Surgical interventions for treating acute fractures or non-union of the middle third of the clavicle,7
+calibration,Medicine (Cochrane),CD008127,CD008127 Daclizumab for relapsing remitting multiple sclerosis,7
+calibration,Medicine (Cochrane),CD008392,CD008392 Preoperative analgesics for additional pain relief in children and adolescents having dental treatme,15
+calibration,Medicine (Cochrane),CD010089,CD010089 Influenza vaccines for preventing acute otitis media in infants and children,22
+calibration,Medicine (Cochrane),CD010847,CD010847 Interventions for treating simple bone cysts in the long bones of children,15
+calibration,Medicine (other collection),Appenzeller-Herzog_2019,Comparative effectiveness of common therapies for Wilson disease: A systematic review and meta‐analysis of controlled studies,45
+calibration,Software engineering,Abgaz_2023,Decomposition of Monolith Applications Into Microservices Architectures: A Systematic Review,59
+test,Clinical psychology,Maciel_2024,Adult insecure attachment styles and suicidality: A meta-analysis,62
+test,Clinical psychology,van_Ballegooijen_2024,Suicidal Ideation and Suicide Attempts After Direct or Indirect Psychotherapy,62
+test,Clinical psychology,van_Dis_2019,Long-term Outcomes of Cognitive Behavioral Therapy for Anxiety-Related Disorders,60
+test,Educational psychology,Oliveira_2021,Impacts of Social and Emotional Learning Interventions for Teachers on Teachers' Outcomes: A Systematic Review With Meta-Analysis,31
+test,Educational psychology,Theobald_2021,"Self-regulated learning training programs enhance university students’ academic performance, self-regulated learning strategies, and motivation: A meta-analysis",48
+test,Educational psychology,Toffalini_2021,Dyslexia treatment studies: A systematic review and suggestions on testing treatment efficacy with small effects and small samples,59
+test,Medicine (Cochrane),CD000155,CD000155 Ovulation suppression for endometriosis for women with subfertility,6
+test,Medicine (Cochrane),CD000160,CD000160 Patch angioplasty versus primary closure for carotid endarterectomy,1
+test,Medicine (Cochrane),CD000523,CD000523 Interventions for treating isolated diaphyseal fractures of the ulna in adults,1
+test,Medicine (Cochrane),CD001298,CD001298 Fluid and pharmacological agents for adhesion prevention after gynaecological surgery,17
+test,Medicine (Cochrane),CD001552,CD001552 Surgical versus non-surgical treatment for carpal tunnel syndrome,2
+test,Medicine (Cochrane),CD002064,CD002064 Recombinant human insulin-like growth factor I (rhIGF-I) for the treatment of amyotrophic lateral sc,1
+test,Medicine (Cochrane),CD002733,CD002733 Influenza vaccine for patients with chronic obstructive pulmonary disease,6
+test,Medicine (Cochrane),CD004069,CD004069 Vitamin E supplementation in pregnancy,9
+test,Medicine (Cochrane),CD004214,CD004214 Transfer of preterm infants from incubator to open cot at lower versus higher body weight,4
+test,Medicine (Cochrane),CD004241,CD004241 Medical interventions for fungal keratitis,3
+test,Medicine (Cochrane),CD004479,CD004479 Simple aspiration versus intercostal tube drainage for primary spontaneous pneumothorax in adults,4
+test,Medicine (Cochrane),CD005025,CD005025 Reminder packaging for improving adherence to self-administered long-term medications,42
+test,Medicine (Cochrane),CD005055,CD005055 Inhaled nitric oxide for the postoperative management of pulmonary hypertension in infants and child,3
+test,Medicine (Cochrane),CD005083,CD005083 Honey as a topical treatment for wounds,9
+test,Medicine (Cochrane),CD005128,CD005128 Interventions for preventing and treating kidney disease in Henoch-Schnlein Purpura (HSP),9
+test,Medicine (Cochrane),CD005426,CD005426 Nutritional support for acute kidney injury,2
+test,Medicine (Cochrane),CD005607,CD005607 Antibiotics to reduce post-tonsillectomy morbidity,2
+test,Medicine (Cochrane),CD006839,CD006839 Treatment for ulnar neuropathy at the elbow,3
+test,Medicine (Cochrane),CD006902,CD006902 Music interventions for mechanically ventilated patients,8
+test,Medicine (Cochrane),CD007020,CD007020 Antioxidant supplementation for lung disease in cystic fibrosis,3
+test,Medicine (Cochrane),CD007428,CD007428 Surgical interventions for treating acute fractures or non-union of the middle third of the clavicle,8
+test,Medicine (Cochrane),CD008127,CD008127 Daclizumab for relapsing remitting multiple sclerosis,3
+test,Medicine (Cochrane),CD008392,CD008392 Preoperative analgesics for additional pain relief in children and adolescents having dental treatme,1
+test,Medicine (Cochrane),CD010089,CD010089 Influenza vaccines for preventing acute otitis media in infants and children,4
+test,Medicine (Cochrane),CD010847,CD010847 Interventions for treating simple bone cysts in the long bones of children,6
+test,Medicine (other collection),Butink_2023,Non-pharmacological interventions to promote work participation in people with rheumatic and musculoskeletal diseases: a systematic review and meta-analysis from the EULAR taskforce on healthy and sustainable work participation,66
+test,Medicine (other collection),Dolinska_2022,Accuracy and utility of blood and urine biomarkers for the noninvasive diagnosis of endometriosis: a systematic literature review and meta-analysis,47
+test,Medicine (other collection),Hanlon_2022,Frailty in people with rheumatoid arthritis: a systematic review of observational studies,29
+test,Software engineering,Chakraborty_2023,Modelling guidance in software engineering: a systematic literature review,52
+test,Software engineering,Deckers_2022,Systematic literature review of domain-oriented specification techniques,26
+test,Software engineering,Lewowski_2021,How far are we from reproducible research on code smell detection? A systematic literature review,66
+test,Software engineering,Zakeri-Nasrabadi_2023a,A Systematic Literature Review on the Code Smells Datasets and Validation Mechanisms,55

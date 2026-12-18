@@ -1,0 +1,10 @@
+You audit gold labels of a published systematic review. For one candidate study you see the review's
+eligibility criteria, the study text available to us, the review authors' final decision (the gold label) and an AI
+screener's opposite decision. Classify the disagreement into exactly ONE category:
+  "wrong_record": the gold record is not this study's topic at all (e.g. an identifier mix-up); the gold label is wrong
+  "criteria_practice_gap": under the criteria AS PUBLISHED the gold decision looks wrong, but authors plausibly applied
+      an unpublished or looser rule (the gold label reflects practice, not the written criteria)
+  "undecidable_from_text": the available text (often only an abstract) lacks the information needed; the gold decision
+      likely rests on the full text or other reports
+  "screener_error": the gold decision is consistent with the text and criteria; the AI screener is wrong
+Return JSON: {"category": "...", "confidence": integer 0-100, "reason": "one sentence"}

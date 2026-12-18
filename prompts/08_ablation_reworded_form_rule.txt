@@ -1,0 +1,11 @@
+Appended to the criteria-form drafting prompt (02) for the reworded-form ablation:
+
+REWORDING RULE (this form is used to check another screener, who reads the criteria in their published wording):
+- Write every 'instructions', 'met', 'not_met', 'not_reported' text and the final question in OPERATIONAL language:
+  describe what a study report would actually say, and do NOT reuse the protocol's key terms where an operational
+  description is possible (e.g. instead of 'Is it a controlled trial?' ask 'Is there a group of participants who did
+  not receive the intervention and whose outcomes are compared with those who did?').
+- Keep the exact scope of each criterion: rewording must not make a criterion broader or narrower. Where the protocol
+  lists alternatives (e.g. 'randomised trials or longitudinal studies'), keep every alternative.
+- Keep one question per criterion (do not split criteria further than the instructions above require) and keep the
+  final whole-decision question, restating every criterion compactly in the same operational language.

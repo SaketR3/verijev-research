@@ -1,0 +1,1389 @@
+item_id,review_id,field,role,test_set,gold_label
+CD000155:3351815,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:10325289,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:2493400,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:2523321,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:2529770,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:1595789,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:1834049,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:2963213,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:1531464,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:395519,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:1386029,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:2974428,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:3107721,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:10428523,CD000155,Medicine (Cochrane),calibration,,include
+CD000155:2137977,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:6452062,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2533617,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:1825135,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:8495764,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:1533376,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2146853,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2533616,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:1833245,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2404805,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:1672673,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2140996,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2140439,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:1836425,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:6365156,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:6454591,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2891631,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:8336864,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2137976,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2137972,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:7128838,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2972167,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2801831,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2142109,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:2531153,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:1442992,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:8333471,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:8458451,CD000155,Medicine (Cochrane),calibration,,exclude
+CD000155:9548161,CD000155,Medicine (Cochrane),test,TIME,include
+CD000155:11679528,CD000155,Medicine (Cochrane),test,TIME,include
+CD000155:10899492,CD000155,Medicine (Cochrane),test,TIME,include
+CD000155:17178185,CD000155,Medicine (Cochrane),test,TIME,include
+CD000155:6210867,CD000155,Medicine (Cochrane),test,TIME,exclude
+CD000155:15656211,CD000155,Medicine (Cochrane),test,TIME,exclude
+CD000160:3276933,CD000160,Medicine (Cochrane),calibration,,include
+CD000160:8114181,CD000160,Medicine (Cochrane),calibration,,include
+CD000160:2709521,CD000160,Medicine (Cochrane),calibration,,include
+CD000160:8301727,CD000160,Medicine (Cochrane),calibration,,include
+CD000160:8298916,CD000160,Medicine (Cochrane),calibration,,include
+CD000160:3310476,CD000160,Medicine (Cochrane),calibration,,include
+CD000160:3675024,CD000160,Medicine (Cochrane),calibration,,exclude
+CD000160:9510277,CD000160,Medicine (Cochrane),test,TIME,include
+CD000523:7675718,CD000523,Medicine (Cochrane),calibration,,include
+CD000523:1527129,CD000523,Medicine (Cochrane),calibration,,include
+CD000523:14668503,CD000523,Medicine (Cochrane),calibration,,include
+CD000523:12240567,CD000523,Medicine (Cochrane),calibration,,exclude
+CD000523:2071204,CD000523,Medicine (Cochrane),calibration,,exclude
+CD000523:9846325,CD000523,Medicine (Cochrane),calibration,,exclude
+CD000523:18260482,CD000523,Medicine (Cochrane),test,TIME,include
+CD001298:6195021,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:9627294,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:11925401,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:2413761,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:2962321,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:11532487,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:14567807,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:2414966,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:11527909,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:15302290,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:12909511,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:2515220,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:6381101,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:6198914,CD001298,Medicine (Cochrane),calibration,,include
+CD001298:14567808,CD001298,Medicine (Cochrane),calibration,,exclude
+CD001298:14644833,CD001298,Medicine (Cochrane),calibration,,exclude
+CD001298:1719197,CD001298,Medicine (Cochrane),calibration,,exclude
+CD001298:9166816,CD001298,Medicine (Cochrane),calibration,,exclude
+CD001298:2409278,CD001298,Medicine (Cochrane),calibration,,exclude
+CD001298:2065792,CD001298,Medicine (Cochrane),calibration,,exclude
+CD001298:17383643,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:18439584,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:12969711,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:17126335,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:21718999,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:18353314,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:15591082,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:16439505,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:18346996,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:22408577,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:9688376,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:21632697,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:16275243,CD001298,Medicine (Cochrane),test,TIME,include
+CD001298:21193191,CD001298,Medicine (Cochrane),test,TIME,exclude
+CD001298:14617474,CD001298,Medicine (Cochrane),test,TIME,exclude
+CD001298:15705404,CD001298,Medicine (Cochrane),test,TIME,exclude
+CD001298:15950364,CD001298,Medicine (Cochrane),test,TIME,exclude
+CD001552:12215131,CD001552,Medicine (Cochrane),calibration,,include
+CD001552:15985575,CD001552,Medicine (Cochrane),test,TIME,include
+CD001552:15692981,CD001552,Medicine (Cochrane),test,TIME,include
+CD002064:9710040,CD002064,Medicine (Cochrane),calibration,,include
+CD002064:9409357,CD002064,Medicine (Cochrane),calibration,,include
+CD002064:16197815,CD002064,Medicine (Cochrane),test,TIME,exclude
+CD002733:342624,CD002733,Medicine (Cochrane),calibration,,include
+CD002733:68383,CD002733,Medicine (Cochrane),calibration,,include
+CD002733:7797897,CD002733,Medicine (Cochrane),calibration,,include
+CD002733:9367461,CD002733,Medicine (Cochrane),calibration,,include
+CD002733:8241913,CD002733,Medicine (Cochrane),calibration,,include
+CD002733:7966893,CD002733,Medicine (Cochrane),calibration,,include
+CD002733:7426351,CD002733,Medicine (Cochrane),calibration,,include
+CD002733:1530193,CD002733,Medicine (Cochrane),calibration,,include
+CD002733:8106775,CD002733,Medicine (Cochrane),calibration,,include
+CD002733:44117,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:9269608,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:9433953,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:3531226,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:3384914,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:1914615,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:8568287,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:46524,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:8421165,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:2294762,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:6378239,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:3346562,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:9595830,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:2037667,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:1096297,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:3778069,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:9778752,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:601735,CD002733,Medicine (Cochrane),calibration,,exclude
+CD002733:12706704,CD002733,Medicine (Cochrane),test,TIME,include
+CD002733:17035445,CD002733,Medicine (Cochrane),test,TIME,include
+CD002733:12522748,CD002733,Medicine (Cochrane),test,TIME,include
+CD002733:12924797,CD002733,Medicine (Cochrane),test,TIME,include
+CD002733:15189916,CD002733,Medicine (Cochrane),test,TIME,include
+CD002733:15612969,CD002733,Medicine (Cochrane),test,TIME,include
+CD004069:12237663,CD004069,Medicine (Cochrane),calibration,,include
+CD004069:9197872,CD004069,Medicine (Cochrane),calibration,,include
+CD004069:11893435,CD004069,Medicine (Cochrane),calibration,,exclude
+CD004069:11566649,CD004069,Medicine (Cochrane),calibration,,exclude
+CD004069:14710104,CD004069,Medicine (Cochrane),calibration,,exclude
+CD004069:15907848,CD004069,Medicine (Cochrane),test,TIME,include
+CD004069:23592317,CD004069,Medicine (Cochrane),test,TIME,include
+CD004069:21174586,CD004069,Medicine (Cochrane),test,TIME,include
+CD004069:23718253,CD004069,Medicine (Cochrane),test,TIME,include
+CD004069:20889523,CD004069,Medicine (Cochrane),test,TIME,include
+CD004069:23573260,CD004069,Medicine (Cochrane),test,TIME,include
+CD004069:18055726,CD004069,Medicine (Cochrane),test,TIME,include
+CD004069:22741171,CD004069,Medicine (Cochrane),test,TIME,exclude
+CD004069:22563751,CD004069,Medicine (Cochrane),test,TIME,exclude
+CD004214:7243513,CD004214,Medicine (Cochrane),calibration,,include
+CD004214:3225660,CD004214,Medicine (Cochrane),calibration,,include
+CD004214:8057185,CD004214,Medicine (Cochrane),calibration,,exclude
+CD004214:1562444,CD004214,Medicine (Cochrane),calibration,,exclude
+CD004214:16398870,CD004214,Medicine (Cochrane),calibration,,exclude
+CD004214:20696729,CD004214,Medicine (Cochrane),test,TIME,include
+CD004214:15232756,CD004214,Medicine (Cochrane),test,TIME,exclude
+CD004214:19461592,CD004214,Medicine (Cochrane),test,TIME,exclude
+CD004214:17314694,CD004214,Medicine (Cochrane),test,TIME,exclude
+CD004241:15887725,CD004241,Medicine (Cochrane),calibration,,include
+CD004241:21105974,CD004241,Medicine (Cochrane),calibration,,include
+CD004241:20565316,CD004241,Medicine (Cochrane),calibration,,include
+CD004241:3281706,CD004241,Medicine (Cochrane),calibration,,include
+CD004241:14507756,CD004241,Medicine (Cochrane),calibration,,include
+CD004241:20547942,CD004241,Medicine (Cochrane),calibration,,include
+CD004241:9377282,CD004241,Medicine (Cochrane),calibration,,include
+CD004241:9828778,CD004241,Medicine (Cochrane),calibration,,include
+CD004241:1096622,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:15829804,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:3508765,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:2378037,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:1905126,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:7840712,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:8830642,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:8776563,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:9590840,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:11520759,CD004241,Medicine (Cochrane),calibration,,exclude
+CD004241:23929517,CD004241,Medicine (Cochrane),test,TIME,include
+CD004241:23246119,CD004241,Medicine (Cochrane),test,TIME,include
+CD004241:21765074,CD004241,Medicine (Cochrane),test,TIME,exclude
+CD004479:11991872,CD004479,Medicine (Cochrane),calibration,,include
+CD004479:7634863,CD004479,Medicine (Cochrane),calibration,,exclude
+CD004479:4095427,CD004479,Medicine (Cochrane),calibration,,exclude
+CD004479:15553207,CD004479,Medicine (Cochrane),calibration,,exclude
+CD004479:10330539,CD004479,Medicine (Cochrane),calibration,,exclude
+CD004479:16507846,CD004479,Medicine (Cochrane),test,TIME,include
+CD004479:20716475,CD004479,Medicine (Cochrane),test,TIME,include
+CD004479:22925840,CD004479,Medicine (Cochrane),test,TIME,include
+CD004479:26022901,CD004479,Medicine (Cochrane),test,TIME,exclude
+CD005025:9701860,CD005025,Medicine (Cochrane),calibration,,include
+CD005025:3958683,CD005025,Medicine (Cochrane),calibration,,include
+CD005025:3415798,CD005025,Medicine (Cochrane),calibration,,include
+CD005025:11052557,CD005025,Medicine (Cochrane),calibration,,include
+CD005025:10868823,CD005025,Medicine (Cochrane),calibration,,include
+CD005025:8227238,CD005025,Medicine (Cochrane),calibration,,include
+CD005025:8263895,CD005025,Medicine (Cochrane),calibration,,include
+CD005025:11898244,CD005025,Medicine (Cochrane),calibration,,include
+CD005025:11469941,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:8023717,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:1578063,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:7180732,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:14678587,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:8773671,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:10086671,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:12479545,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:10547171,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:10096730,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:902005,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:7847248,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:8347915,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:10935052,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:6430689,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:9763719,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:6812415,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:8231604,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:1954641,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:1934001,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:9763721,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:12581438,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:7351109,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:8847198,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:837099,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:1745461,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:7947128,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:3794142,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:10560719,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:11417034,CD005025,Medicine (Cochrane),calibration,,exclude
+CD005025:19302904,CD005025,Medicine (Cochrane),test,TIME,include
+CD005025:17344015,CD005025,Medicine (Cochrane),test,TIME,include
+CD005025:18192132,CD005025,Medicine (Cochrane),test,TIME,include
+CD005025:16623018,CD005025,Medicine (Cochrane),test,TIME,include
+CD005025:16107989,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:18314294,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:16378015,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:15812617,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:15812103,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:15959425,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:19919400,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:19770778,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:19460887,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:15950838,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:18361541,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:19370627,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:21289948,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:15665005,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:16708043,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:16480396,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:16353919,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:18377134,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:18053457,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:17389285,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:18396608,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:16396688,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:18843723,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:17587364,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:17502632,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:19815286,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:15846723,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:20528525,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:16972985,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:18990964,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:18578221,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:17899047,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:16790458,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:19328598,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:17244834,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:15632223,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:17134351,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005025:17924286,CD005025,Medicine (Cochrane),test,TIME,exclude
+CD005055:10892945,CD005055,Medicine (Cochrane),calibration,,include
+CD005055:11081528,CD005055,Medicine (Cochrane),calibration,,include
+CD005055:10966281,CD005055,Medicine (Cochrane),calibration,,include
+CD005055:9661544,CD005055,Medicine (Cochrane),calibration,,include
+CD005055:9485226,CD005055,Medicine (Cochrane),calibration,,exclude
+CD005055:15073704,CD005055,Medicine (Cochrane),calibration,,exclude
+CD005055:9012900,CD005055,Medicine (Cochrane),calibration,,exclude
+CD005055:16798303,CD005055,Medicine (Cochrane),calibration,,exclude
+CD005055:23228403,CD005055,Medicine (Cochrane),test,TIME,exclude
+CD005055:22825900,CD005055,Medicine (Cochrane),test,TIME,exclude
+CD005055:21318559,CD005055,Medicine (Cochrane),test,TIME,exclude
+CD005083:10085281,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:20368852,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:18752540,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:17068655,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:18161896,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:16550669,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:17708384,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:17466071,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:19222654,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:18935732,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:2032114,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:8330089,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:7945822,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:8884013,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:9625243,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:10630854,CD005083,Medicine (Cochrane),calibration,,include
+CD005083:18376651,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:12567050,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:17133045,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:15022655,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:15298770,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:15671696,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:15278008,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:15679495,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:1551035,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:12673463,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:27528993,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:15160574,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:16722850,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:15788475,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:22092836,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:12439453,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:20649832,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:12562348,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:12426450,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:16543212,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:4008075,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:23105479,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:15992237,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:11379464,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:15575578,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:6638413,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:8709689,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:17413836,CD005083,Medicine (Cochrane),calibration,,exclude
+CD005083:25177115,CD005083,Medicine (Cochrane),test,TIME,include
+CD005083:22985336,CD005083,Medicine (Cochrane),test,TIME,include
+CD005083:23273638,CD005083,Medicine (Cochrane),test,TIME,exclude
+CD005083:25187187,CD005083,Medicine (Cochrane),test,TIME,exclude
+CD005083:20646771,CD005083,Medicine (Cochrane),test,TIME,exclude
+CD005083:23843589,CD005083,Medicine (Cochrane),test,TIME,exclude
+CD005083:21831489,CD005083,Medicine (Cochrane),test,TIME,exclude
+CD005083:24455516,CD005083,Medicine (Cochrane),test,TIME,exclude
+CD005083:23723644,CD005083,Medicine (Cochrane),test,TIME,exclude
+CD005128:1343079,CD005128,Medicine (Cochrane),calibration,,include
+CD005128:16887443,CD005128,Medicine (Cochrane),calibration,,include
+CD005128:14634864,CD005128,Medicine (Cochrane),calibration,,include
+CD005128:14714360,CD005128,Medicine (Cochrane),calibration,,exclude
+CD005128:20505654,CD005128,Medicine (Cochrane),test,TIME,include
+CD005128:23845696,CD005128,Medicine (Cochrane),test,TIME,include
+CD005128:20852275,CD005128,Medicine (Cochrane),test,TIME,include
+CD005128:18327651,CD005128,Medicine (Cochrane),test,TIME,exclude
+CD005128:12575571,CD005128,Medicine (Cochrane),test,TIME,exclude
+CD005128:18679605,CD005128,Medicine (Cochrane),test,TIME,exclude
+CD005128:16722386,CD005128,Medicine (Cochrane),test,TIME,exclude
+CD005128:20578379,CD005128,Medicine (Cochrane),test,TIME,exclude
+CD005128:19526764,CD005128,Medicine (Cochrane),test,TIME,exclude
+CD005426:6783809,CD005426,Medicine (Cochrane),calibration,,include
+CD005426:6429406,CD005426,Medicine (Cochrane),calibration,,include
+CD005426:15998652,CD005426,Medicine (Cochrane),calibration,,include
+CD005426:17492348,CD005426,Medicine (Cochrane),calibration,,include
+CD005426:808871,CD005426,Medicine (Cochrane),calibration,,exclude
+CD005426:101071,CD005426,Medicine (Cochrane),calibration,,exclude
+CD005426:807007,CD005426,Medicine (Cochrane),calibration,,exclude
+CD005426:105386,CD005426,Medicine (Cochrane),calibration,,exclude
+CD005426:16844602,CD005426,Medicine (Cochrane),calibration,,exclude
+CD005426:17318498,CD005426,Medicine (Cochrane),test,TIME,exclude
+CD005426:8586527,CD005426,Medicine (Cochrane),test,TIME,exclude
+CD005607:8961683,CD005607,Medicine (Cochrane),calibration,,include
+CD005607:10596882,CD005607,Medicine (Cochrane),calibration,,include
+CD005607:1738544,CD005607,Medicine (Cochrane),calibration,,include
+CD005607:2299950,CD005607,Medicine (Cochrane),calibration,,include
+CD005607:10471871,CD005607,Medicine (Cochrane),calibration,,include
+CD005607:12803788,CD005607,Medicine (Cochrane),calibration,,include
+CD005607:3516177,CD005607,Medicine (Cochrane),calibration,,include
+CD005607:15236888,CD005607,Medicine (Cochrane),calibration,,exclude
+CD005607:8733458,CD005607,Medicine (Cochrane),calibration,,exclude
+CD005607:81588,CD005607,Medicine (Cochrane),calibration,,exclude
+CD005607:9489384,CD005607,Medicine (Cochrane),calibration,,exclude
+CD005607:18661005,CD005607,Medicine (Cochrane),test,TIME,include
+CD005607:19793040,CD005607,Medicine (Cochrane),test,TIME,exclude
+CD006839:15730578,CD006839,Medicine (Cochrane),calibration,,include
+CD006839:16462483,CD006839,Medicine (Cochrane),calibration,,include
+CD006839:15617592,CD006839,Medicine (Cochrane),calibration,,include
+CD006839:8836069,CD006839,Medicine (Cochrane),calibration,,include
+CD006839:16061314,CD006839,Medicine (Cochrane),calibration,,include
+CD006839:19282413,CD006839,Medicine (Cochrane),calibration,,include
+CD006839:16955847,CD006839,Medicine (Cochrane),calibration,,exclude
+CD006839:22117977,CD006839,Medicine (Cochrane),calibration,,exclude
+CD006839:26595347,CD006839,Medicine (Cochrane),test,TIME,include
+CD006839:25522919,CD006839,Medicine (Cochrane),test,TIME,include
+CD006839:23798941,CD006839,Medicine (Cochrane),test,TIME,include
+CD006902:7787918,CD006902,Medicine (Cochrane),calibration,,include
+CD006902:17322014,CD006902,Medicine (Cochrane),calibration,,include
+CD006902:18074473,CD006902,Medicine (Cochrane),calibration,,include
+CD006902:17085009,CD006902,Medicine (Cochrane),calibration,,include
+CD006902:15840076,CD006902,Medicine (Cochrane),calibration,,include
+CD006902:11604980,CD006902,Medicine (Cochrane),calibration,,include
+CD006902:12590891,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:7565526,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:10160836,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:11040559,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:11712475,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:14579198,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:8000922,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:8000919,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:21275332,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:12952774,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:8700604,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:16983853,CD006902,Medicine (Cochrane),calibration,,exclude
+CD006902:23499420,CD006902,Medicine (Cochrane),test,TIME,include
+CD006902:23689789,CD006902,Medicine (Cochrane),test,TIME,include
+CD006902:20492042,CD006902,Medicine (Cochrane),test,TIME,include
+CD006902:21323778,CD006902,Medicine (Cochrane),test,TIME,include
+CD006902:18836973,CD006902,Medicine (Cochrane),test,TIME,include
+CD006902:21543962,CD006902,Medicine (Cochrane),test,TIME,exclude
+CD006902:22475701,CD006902,Medicine (Cochrane),test,TIME,exclude
+CD006902:23042464,CD006902,Medicine (Cochrane),test,TIME,exclude
+CD007020:7658286,CD007020,Medicine (Cochrane),calibration,,include
+CD007020:8504531,CD007020,Medicine (Cochrane),calibration,,include
+CD007020:10838464,CD007020,Medicine (Cochrane),calibration,,include
+CD007020:12499335,CD007020,Medicine (Cochrane),calibration,,include
+CD007020:16398871,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:12200905,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:7294874,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:738846,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:874086,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:1136541,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:8777920,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:8669420,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:11146325,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:1782132,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:8496768,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:11757788,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:16784903,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:17216337,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:8732895,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:7702029,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:7699188,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:7218000,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:2244539,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:8582644,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:8615355,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:8563224,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:9174484,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:14585310,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:11916752,CD007020,Medicine (Cochrane),calibration,,exclude
+CD007020:15653998,CD007020,Medicine (Cochrane),test,TIME,include
+CD007020:23631796,CD007020,Medicine (Cochrane),test,TIME,include
+CD007020:18214943,CD007020,Medicine (Cochrane),test,TIME,exclude
+CD007428:15220879,CD007428,Medicine (Cochrane),calibration,,include
+CD007428:18019991,CD007428,Medicine (Cochrane),calibration,,include
+CD007428:18978272,CD007428,Medicine (Cochrane),calibration,,include
+CD007428:12132189,CD007428,Medicine (Cochrane),calibration,,exclude
+CD007428:15868133,CD007428,Medicine (Cochrane),calibration,,exclude
+CD007428:17364177,CD007428,Medicine (Cochrane),calibration,,exclude
+CD007428:10707218,CD007428,Medicine (Cochrane),calibration,,exclude
+CD007428:21948051,CD007428,Medicine (Cochrane),test,TIME,include
+CD007428:20713274,CD007428,Medicine (Cochrane),test,TIME,include
+CD007428:16463317,CD007428,Medicine (Cochrane),test,TIME,include
+CD007428:20941694,CD007428,Medicine (Cochrane),test,TIME,exclude
+CD007428:20808586,CD007428,Medicine (Cochrane),test,TIME,exclude
+CD007428:22229609,CD007428,Medicine (Cochrane),test,TIME,exclude
+CD007428:23000038,CD007428,Medicine (Cochrane),test,TIME,exclude
+CD007428:20664374,CD007428,Medicine (Cochrane),test,TIME,exclude
+CD008127:19136546,CD008127,Medicine (Cochrane),calibration,,exclude
+CD008127:15161974,CD008127,Medicine (Cochrane),calibration,,exclude
+CD008127:16585503,CD008127,Medicine (Cochrane),calibration,,exclude
+CD008127:19364933,CD008127,Medicine (Cochrane),calibration,,exclude
+CD008127:19364932,CD008127,Medicine (Cochrane),calibration,,exclude
+CD008127:15499632,CD008127,Medicine (Cochrane),calibration,,exclude
+CD008127:17709711,CD008127,Medicine (Cochrane),calibration,,exclude
+CD008127:22076546,CD008127,Medicine (Cochrane),test,TIME,exclude
+CD008127:21149803,CD008127,Medicine (Cochrane),test,TIME,exclude
+CD008127:20163990,CD008127,Medicine (Cochrane),test,TIME,include
+CD008392:21470320,CD008392,Medicine (Cochrane),calibration,,include
+CD008392:11455373,CD008392,Medicine (Cochrane),calibration,,include
+CD008392:11113797,CD008392,Medicine (Cochrane),calibration,,include
+CD008392:8219927,CD008392,Medicine (Cochrane),calibration,,include
+CD008392:7617493,CD008392,Medicine (Cochrane),calibration,,include
+CD008392:19154270,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:17273178,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:17920504,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:17920505,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:3470325,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:19815152,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:8017354,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:21195257,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:15825785,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:16279825,CD008392,Medicine (Cochrane),calibration,,exclude
+CD008392:25355194,CD008392,Medicine (Cochrane),test,TIME,exclude
+CD010089:10643853,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:19395948,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:7550814,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:8648202,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:14506120,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:20003918,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:12087523,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:8169405,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:17596805,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:17142512,CD010089,Medicine (Cochrane),calibration,,include
+CD010089:17006279,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:9580647,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:17301299,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:23052610,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:12804844,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:18448618,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:9302748,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:1849344,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:10699339,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:15056235,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:14551476,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:21995388,CD010089,Medicine (Cochrane),calibration,,exclude
+CD010089:14872180,CD010089,Medicine (Cochrane),test,TIME,exclude
+CD010089:25875868,CD010089,Medicine (Cochrane),test,TIME,exclude
+CD010089:27538259,CD010089,Medicine (Cochrane),test,TIME,exclude
+CD010089:26742001,CD010089,Medicine (Cochrane),test,TIME,exclude
+CD010847:18381307,CD010847,Medicine (Cochrane),calibration,,include
+CD010847:2654826,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:17762678,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:12002502,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:17322439,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:2300515,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:20360508,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:20550031,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:21189770,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:6363446,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:20721725,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:2356687,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:11922366,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:23346253,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:23498210,CD010847,Medicine (Cochrane),calibration,,exclude
+CD010847:26878509,CD010847,Medicine (Cochrane),test,TIME,exclude
+CD010847:23412403,CD010847,Medicine (Cochrane),test,TIME,exclude
+CD010847:26521097,CD010847,Medicine (Cochrane),test,TIME,exclude
+CD010847:25985373,CD010847,Medicine (Cochrane),test,TIME,exclude
+CD010847:27075249,CD010847,Medicine (Cochrane),test,TIME,exclude
+CD010847:26466473,CD010847,Medicine (Cochrane),test,TIME,exclude
+Appenzeller-Herzog_2019:W2140346666,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2906450930,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,include
+Appenzeller-Herzog_2019:W2025030726,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2621217611,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,include
+Appenzeller-Herzog_2019:W2049702587,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2110697645,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,include
+Appenzeller-Herzog_2019:W2072870542,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2075291906,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W4300758089,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W259804505,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,include
+Appenzeller-Herzog_2019:W2139718215,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W1985366957,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W573755264,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,include
+Appenzeller-Herzog_2019:W1987557001,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2786099577,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W122745426,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,include
+Appenzeller-Herzog_2019:W1989815568,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,include
+Appenzeller-Herzog_2019:W2038970734,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2073974637,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2141060691,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,include
+Appenzeller-Herzog_2019:W4300024732,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2109464415,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2113737860,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W4205483443,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W1964557232,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W4298228088,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2169415304,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2039776181,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2092177672,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W1999946771,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W107324294,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2740421107,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2613702606,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2422123087,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2241843895,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2081020794,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W4292361613,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2095874720,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2001235208,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W1859409623,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W1976161743,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2736534602,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2580468652,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2410037054,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Appenzeller-Herzog_2019:W2337191456,Appenzeller-Herzog_2019,Medicine (other collection),calibration,,exclude
+Hanlon_2022:W3137932039,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W2885945995,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W3039709015,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W2982534436,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W2755651830,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W3097674727,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W2898481586,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W3046788577,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W3107485285,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W3108414770,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W2996332045,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W2982227367,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W2989750877,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W2788354632,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W3092772098,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W3093941538,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W2514311008,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W2345425230,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W2999628584,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W3135526661,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W3027864088,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W2965539672,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W2581298254,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W2976636025,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W2997607867,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W2110271723,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W3093166361,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),include
+Hanlon_2022:W2124227426,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Hanlon_2022:W2739506045,Hanlon_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Maciel_2024:W2112339418,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2141631143,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2333847492,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W4214665157,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2035930137,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2017669648,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W1967578449,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2062906216,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2042181913,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W3023267085,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W4318966676,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W1990226452,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2079579416,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W4284882715,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2039624805,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2811015176,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W1969254304,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2072304688,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2010049176,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2783724135,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2059262644,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2102817183,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2139404987,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W1984856723,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2165748043,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2586256880,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W3024719146,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2949455684,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2042353754,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W4282926897,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2067105934,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W3179382432,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W147125172,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W3023479855,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2164754586,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2006623428,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W3014132279,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2966502954,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2084844604,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2111541151,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W4229026781,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2416648163,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W3093290481,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2055093221,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W3192277737,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W4280643420,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2034097454,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W1808247570,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2152850843,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2573877215,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2410269968,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W1982911068,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W3010844100,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W4298144050,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2025432730,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W4213424284,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2128538436,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Maciel_2024:W2889140645,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2416287409,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W4308062257,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2070267795,Maciel_2024,Clinical psychology,test,Clinical psychology,exclude
+Maciel_2024:W2047563549,Maciel_2024,Clinical psychology,test,Clinical psychology,include
+Theobald_2021:W2532406493,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W80259878,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2127792098,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2103446211,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2014438932,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2101118756,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W1936202937,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2469095610,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2070111157,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W1969389648,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2168406945,Theobald_2021,Educational psychology,test,Educational psychology,include
+Theobald_2021:W1547207304,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2015144545,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2033540231,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2317179539,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W83764534,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2249440590,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2051800281,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W1878139693,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2111592062,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2264272693,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2010710381,Theobald_2021,Educational psychology,test,Educational psychology,include
+Theobald_2021:W2025300118,Theobald_2021,Educational psychology,test,Educational psychology,include
+Theobald_2021:W2158600629,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2805510642,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W1998425205,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W149366021,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2787953593,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2000329591,Theobald_2021,Educational psychology,test,Educational psychology,include
+Theobald_2021:W2080818236,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2585138354,Theobald_2021,Educational psychology,test,Educational psychology,include
+Theobald_2021:W173156375,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2264946283,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W1604838440,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2073852917,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2522978391,Theobald_2021,Educational psychology,test,Educational psychology,include
+Theobald_2021:W2065889486,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2597929915,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2053873145,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2049558364,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2133262941,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W3038409306,Theobald_2021,Educational psychology,test,Educational psychology,include
+Theobald_2021:W2586543169,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W1718316233,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2974818925,Theobald_2021,Educational psychology,test,Educational psychology,include
+Theobald_2021:W2067161510,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W2014435865,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Theobald_2021:W1700672300,Theobald_2021,Educational psychology,test,Educational psychology,exclude
+Lewowski_2021:W2594575963,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2027270827,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2130194898,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2102751788,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2006793764,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2116148528,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2017198493,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W4292013059,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2982141848,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2994661826,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W1847720358,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W1589067009,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2940648787,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2092420579,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2617499492,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W1992735084,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2245188050,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2025677988,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2113867035,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2073792498,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2010255648,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2150625980,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2767550398,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2550458429,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2167804243,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2106013472,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W1995146194,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2980998888,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2969368867,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2751180361,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2168285140,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2579500971,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2088986462,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W3012957750,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2794185179,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W4407810149,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2994139433,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2729177868,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W1988997230,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W4237272117,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2888587644,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W1991718349,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2069240029,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W1992680311,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2901656363,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2008593255,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W1970029789,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W3003478215,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2809258218,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2073457290,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2121316451,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2919470919,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2572394326,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2750638176,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2735562533,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W4253136463,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2343813548,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2130509252,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2034400602,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2171830961,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2883396228,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2889597028,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W1958233763,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2604125536,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Lewowski_2021:W2978003836,Lewowski_2021,Software engineering,test,Software engineering,include
+Lewowski_2021:W2563451044,Lewowski_2021,Software engineering,test,Software engineering,exclude
+Abgaz_2023:W3129183051,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2889019823,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2772864159,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3157082678,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W3161798831,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2754403750,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2943600496,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2606615959,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3126765137,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2974106837,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2351197002,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2792406083,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3030504092,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2787588393,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3160965153,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2890802940,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3082730455,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W3134592121,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W3184007005,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2943091240,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2947547390,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2754219089,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3168611921,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3172186919,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2899321527,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2969643959,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W3039346278,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W3026984943,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2721895444,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2774960226,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3028783161,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W3128893649,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W3134892348,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3041608367,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W3033791609,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2888006113,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2942980521,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2531091143,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2945008930,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W967389809,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2890490568,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2967819432,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2896052545,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2945774639,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3134747259,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3146820785,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3209994714,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2519996271,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3135189468,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3214540975,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W3080543622,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3125537545,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2793609214,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2951222477,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W3009802190,Abgaz_2023,Software engineering,calibration,,include
+Abgaz_2023:W2943678798,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W4312100196,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2967510429,Abgaz_2023,Software engineering,calibration,,exclude
+Abgaz_2023:W2964062812,Abgaz_2023,Software engineering,calibration,,exclude
+Dolinska_2022:W1979948892,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2107137739,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2045663983,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W1970243585,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2050558848,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),include
+Dolinska_2022:W2957014685,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2092691632,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2964460357,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2158537745,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W3201827650,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W3092923023,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2998336173,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2155742736,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W3082638054,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2910222758,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2141436010,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),include
+Dolinska_2022:W3211003068,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W4244351555,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2968520120,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2170070360,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),include
+Dolinska_2022:W2559764858,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W3035681010,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2951326119,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),include
+Dolinska_2022:W3082252180,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2129793603,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2599854323,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),include
+Dolinska_2022:W3045670813,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2614203370,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2117027199,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W147173484,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2601024278,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2318804922,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2792330774,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2316791087,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2157621041,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2347155122,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),include
+Dolinska_2022:W2413658214,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2133891301,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),include
+Dolinska_2022:W2413872551,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2910510178,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2008677797,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2754753507,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W4250432904,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2089646129,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),include
+Dolinska_2022:W2091694687,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W2408942746,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Dolinska_2022:W3005788812,Dolinska_2022,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2970780625,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W1974566083,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2145594820,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W3023475886,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2106863994,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2912044132,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2114045178,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2153048691,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2061918260,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2023196035,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W3003740306,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2132927413,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W943391893,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2032827610,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W1991092998,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2323541750,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2093265035,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2157515934,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2071909735,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2264483956,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2598954484,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2942834901,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2339986368,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2289692232,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2800647420,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2079898261,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2076812054,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W1978146873,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2405102205,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2073842708,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2013503454,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W3022309075,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W3000485708,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2024908107,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2763524505,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2461008676,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2305362759,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W1964203825,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2997011698,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2107677951,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2409219442,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W1979351102,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2738163106,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2758842377,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W1579442145,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2102907842,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2607027669,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2087457633,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2012174225,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2982381358,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2904055945,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W1698370814,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2057567720,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2115670309,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W3033529394,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2278472557,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2129322795,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2936050619,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2546926077,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2290685478,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2776032181,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2604314275,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W2005681102,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2133910343,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+Butink_2023:W2152366548,Butink_2023,Medicine (other collection),test,Medicine (other collection),include
+Butink_2023:W3000937778,Butink_2023,Medicine (other collection),test,Medicine (other collection),exclude
+van_Dis_2019:W2497705158,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2332663295,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W1985987720,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2167003231,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2487898614,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2035130458,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W1980764277,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2156254681,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W1902231566,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2338944492,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2132211556,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2111438706,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2063963827,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2070131987,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2570086898,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2120540917,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2513068825,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2230048542,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2080614410,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2100008637,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2130549483,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2167904835,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2082564226,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2161085157,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2111471105,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2154899494,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W1998292544,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2787126648,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W1970626233,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2582850333,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2605163318,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2130517010,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2596256176,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2039669516,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2283510631,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2565451694,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2120574168,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2080572198,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2169718072,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2116762559,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2166944604,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W1980195366,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2883437485,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2088572302,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2146331719,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2026629696,van_Dis_2019,Clinical psychology,test,Clinical psychology,include
+van_Dis_2019:W2168003282,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2059796833,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2792854615,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2010882652,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2523629609,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2609064455,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2130684062,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2155083274,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2552111754,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2107078416,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W1993926231,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2010269397,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2121888840,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Dis_2019:W2099538769,van_Dis_2019,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3016413332,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2997505088,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2327669467,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W4212923019,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2962957271,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W1975263523,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W1994140234,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W3092798189,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2947879569,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2551164964,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W3013833626,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2890318487,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3104619877,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2169907917,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W2901852142,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3037012975,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W2960567646,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W1977180463,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2947727531,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W4388425246,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W3203403066,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3134712891,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2982522267,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2123241032,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2915003376,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W3099015312,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3110024341,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3086239079,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2946117186,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2792631858,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3038756451,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W1965689129,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W2182059932,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2899387637,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3208153207,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2131310813,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W2076320003,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W2095681956,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W4281686890,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3084193168,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2898507590,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2164291517,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W2800263609,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W4386910263,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2954328458,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2117242228,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W107007631,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2017728437,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W4323294629,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W4200269637,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3141892614,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2169253176,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,include
+van_Ballegooijen_2024:W4309657236,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W1973864152,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W4286585900,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2097091686,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2159858184,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2627014958,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3098278441,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W2970975020,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W3113330641,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+van_Ballegooijen_2024:W4319755537,van_Ballegooijen_2024,Clinical psychology,test,Clinical psychology,exclude
+Boersma-van_Dam_2024:W2115400442,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W1989786769,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2012193564,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W1988520993,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W1989500473,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2059711622,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W1978388567,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W4304813445,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2075336300,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2039582007,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2560047049,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2933524408,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W1939140705,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2087048968,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2013683065,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W4283260149,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2269168768,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2158768815,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2162204821,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2392742950,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W3094348685,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2055031591,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2599620944,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W1971782056,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2166171407,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2013583875,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2075212236,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2894017286,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2071132995,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W1648551648,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W1977422416,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2011932409,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W1929048319,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2010426933,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2072274948,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2467339058,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2092352124,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2409420259,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2042881941,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2326464462,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2020455987,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2030264095,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2008464706,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W1998345275,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2049583937,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W1971430483,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2028303432,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2086890995,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W3184848569,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2794087832,Boersma-van_Dam_2024,Clinical psychology,calibration,,include
+Boersma-van_Dam_2024:W2326255586,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2009565311,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Boersma-van_Dam_2024:W2946404278,Boersma-van_Dam_2024,Clinical psychology,calibration,,exclude
+Noetel_2021:W4242951470,Noetel_2021,Educational psychology,calibration,,include
+Noetel_2021:W2068484537,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2580925931,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2500488954,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2153093261,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2540389696,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W1845074398,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2107946292,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2573960464,Noetel_2021,Educational psychology,calibration,,include
+Noetel_2021:W2031526128,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2734580181,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W1571590820,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2100242321,Noetel_2021,Educational psychology,calibration,,include
+Noetel_2021:W2598918243,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2751531535,Noetel_2021,Educational psychology,calibration,,include
+Noetel_2021:W2737892366,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2010552083,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2084041350,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2947160792,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2914516282,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2341432225,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W1537640069,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2008936954,Noetel_2021,Educational psychology,calibration,,include
+Noetel_2021:W2963953472,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W1965255565,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2087630550,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2896462531,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2076421699,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2113342655,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2501325537,Noetel_2021,Educational psychology,calibration,,include
+Noetel_2021:W4256624269,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2071841160,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W1541659199,Noetel_2021,Educational psychology,calibration,,include
+Noetel_2021:W2945435832,Noetel_2021,Educational psychology,calibration,,include
+Noetel_2021:W2074241739,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2986195874,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2009761498,Noetel_2021,Educational psychology,calibration,,exclude
+Noetel_2021:W2292446582,Noetel_2021,Educational psychology,calibration,,exclude
+Toffalini_2021:W2589064692,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2781970444,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2197217725,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W1964396541,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2506307362,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2196425708,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2901169896,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2560158202,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2889081483,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2295136128,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2914560662,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2990824829,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2408290160,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2081343603,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2343281146,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W1973542370,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2290192811,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2271371237,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2194032958,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2525738433,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2989975181,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2596619818,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2770280349,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2474659623,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W852678455,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2966011965,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2009301785,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2968410627,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2735192756,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2285935892,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2536042301,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2996770343,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W1522405206,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2132601010,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2018721404,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W1513769446,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2404960913,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2475217913,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2982385617,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W4298298801,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2923163488,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2769877620,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2804263949,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2148632955,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2962652546,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2984021822,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2407036885,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W1827283040,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2771199776,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2974478019,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2601278433,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2839057249,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2997835027,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W4231950363,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2228179853,Toffalini_2021,Educational psychology,test,Educational psychology,include
+Toffalini_2021:W2006830859,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W279001826,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W1960954713,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Toffalini_2021:W2937599701,Toffalini_2021,Educational psychology,test,Educational psychology,exclude
+Oliveira_2021:W2022871714,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2097173491,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2053689260,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2026974075,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2120306483,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2955684910,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2109950797,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2560341338,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2403488992,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2127246214,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2148727826,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2167643849,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2345261191,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2085710876,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2311632781,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2588419425,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2163855447,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2077170239,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2163586280,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2107546587,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W1607583389,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W1536186117,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2737485383,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2971366751,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2161142700,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2765752686,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2062013185,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W1510734920,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W1999549808,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2141561234,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Oliveira_2021:W2802000010,Oliveira_2021,Educational psychology,test,Educational psychology,include
+Zakeri-Nasrabadi_2023a:W2742512005,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,include
+Zakeri-Nasrabadi_2023a:W2403793401,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W1967261732,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W4241233223,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2084881815,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2898604278,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2129833366,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2801360630,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W3084309722,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2773906175,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2956730627,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2604125536,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2026804661,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W4254893100,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2953617193,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2978003836,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2068011713,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,include
+Zakeri-Nasrabadi_2023a:W2803182674,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2168285140,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2974603634,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2940648787,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2916580043,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2968919339,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2547211210,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,include
+Zakeri-Nasrabadi_2023a:W2133345877,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W3029779595,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2955240862,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2732842085,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2795469443,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W3159430786,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W1958233763,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2965526865,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,include
+Zakeri-Nasrabadi_2023a:W2092416205,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W3121314849,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2548997977,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2994248615,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2017319352,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2999260806,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W3088620338,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,include
+Zakeri-Nasrabadi_2023a:W2979341077,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W3036785783,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2966829940,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2973609560,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W3037036768,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2003148182,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2120951650,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2765096551,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2897267813,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W3012957750,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2154523049,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2951101733,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2069240029,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2754176165,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W3030599819,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Zakeri-Nasrabadi_2023a:W2128802059,Zakeri-Nasrabadi_2023a,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2141838402,Chakraborty_2023,Software engineering,test,Software engineering,include
+Chakraborty_2023:W2084078599,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3143868368,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2332097167,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2108794103,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3118244000,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3047861925,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2928487989,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3171042871,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W4205430121,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2771210094,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W1709956658,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3205561606,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2085762136,Chakraborty_2023,Software engineering,test,Software engineering,include
+Chakraborty_2023:W2083186005,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2077687970,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2006250721,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W1944814926,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2135659575,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W4283746547,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2402684788,Chakraborty_2023,Software engineering,test,Software engineering,include
+Chakraborty_2023:W4207041150,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3208025039,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3036876888,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W4311969879,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2544624301,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2135947016,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2460787798,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2048422177,Chakraborty_2023,Software engineering,test,Software engineering,include
+Chakraborty_2023:W3210930890,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2399686238,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2163786914,Chakraborty_2023,Software engineering,test,Software engineering,include
+Chakraborty_2023:W2031152746,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3041102159,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2122712930,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W1584081818,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W4308085840,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2125414811,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W4200351345,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W1966261881,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W4312270241,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2403116186,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W1801877240,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W1993659777,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W1976528583,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2135839366,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W1910063962,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2319538098,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W1987162539,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3156852233,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W2460444813,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Chakraborty_2023:W3165766250,Chakraborty_2023,Software engineering,test,Software engineering,exclude
+Deckers_2022:W135080737,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W2980145687,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W2187120481,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W2524073252,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W1480824374,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W1540310070,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W4231499262,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W2063013236,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W1966162763,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W2516064460,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W785648931,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W2162768729,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W2164078185,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W2099467513,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W2139115665,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W156406397,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W2883372955,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W2761187327,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W2058907533,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W200297352,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W2013918043,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W2084457113,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W2136663052,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W2100040503,Deckers_2022,Software engineering,test,Software engineering,include
+Deckers_2022:W1415852435,Deckers_2022,Software engineering,test,Software engineering,exclude
+Deckers_2022:W2397197317,Deckers_2022,Software engineering,test,Software engineering,exclude
